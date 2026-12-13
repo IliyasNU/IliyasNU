@@ -1,48 +1,20 @@
-<div align="center">
+# hey, i'm Iliyas 👋
 
-# Hi, I'm Iliyas 👋
+CS student at Nazarbayev University. Mostly writing Python these days — backend stuff, bots, and little tools I want to use myself. Also interested in AI and how to actually build things with it.
 
-### Python · Backend · AI-powered tools
+Still learning a lot. This GitHub is a mix of personal projects, uni work, and experiments.
 
-I enjoy turning ideas into useful software — from APIs and bots to tools that make everyday work easier.
+## some things i've worked on
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+- [FloatAI](https://github.com/IliyasNU/floatai-desktop) — an AI assistant that lets you ask about selected text without leaving the page.
+- [BiletFlow](https://github.com/IliyasNU/palantir) — event tickets and QR check-in. Built with a team for a software engineering course.
+- [matchbot](https://github.com/IliyasNU/matchbot) — a bot for finding study buddies.
+- [moodle-bot](https://github.com/IliyasNU/moodle-bot) — sends Telegram notifications about course updates and deadlines.
+- [backend-trainer](https://github.com/IliyasNU/backend-trainer) — practice tasks for Python, SQL, FastAPI, Docker and interviews.
+- [MinimizeToTray Clean](https://github.com/IliyasNU/MinimizeToTray-Clean) — a small C# Windows utility for hiding and restoring windows.
 
-</div>
+## tools i use / am learning
 
----
+Python, FastAPI, PostgreSQL, SQLAlchemy, Git, Docker, pytest, GitHub Actions, Linux. A bit of TypeScript and C# too.
 
-## What I'm building
-
-🤖 **AI-powered experiences** — practical interfaces for interacting with language models.
-
-⚙️ **Backend systems** — APIs, databases, automation, testing, and deployment workflows.
-
-📚 **Learning in public** — strengthening Python, algorithms, SQL, and software engineering fundamentals.
-
-## Selected projects
-
-| Project | What it does |
-| :--- | :--- |
-| [**FloatAI**](https://github.com/IliyasNU/floatai-desktop) | AI assistant for selected text, with a floating chat and support for OpenAI-compatible providers. |
-| [**BiletFlow**](https://github.com/IliyasNU/palantir) | Team project for event ticketing and QR check-in, built for a software engineering course. |
-| [**Matchbot**](https://github.com/IliyasNU/matchbot) | A Python bot that helps students find study partners. |
-| [**Moodle Bot**](https://github.com/IliyasNU/moodle-bot) | Telegram notifications for course changes and deadlines, using Moodle's API. |
-| [**Backend Trainer**](https://github.com/IliyasNU/backend-trainer) | A practice collection covering Python, algorithms, SQL, FastAPI, Docker and CI. |
-| [**MinimizeToTray Clean**](https://github.com/IliyasNU/MinimizeToTray-Clean) | An independent C# Windows tray utility for hiding and restoring windows. |
-
-## Toolbox
-
-**Backend** · Python · FastAPI · SQL · PostgreSQL · SQLAlchemy · REST APIs  
-**Engineering** · Git · Docker · pytest · GitHub Actions · Linux  
-**Exploring** · AI integrations · TypeScript · C#
-
----
-
-<div align="center">
-  <sub>Building, learning, and improving one project at a time.</sub>
-</div>
+Currently spending time on backend development and ML/AI. Always something else to figure out.
