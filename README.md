@@ -1,6 +1,6 @@
 # hey, i'm Iliyas 👋
 
-CS student at Nazarbayev University. Mostly writing Python these days — backend stuff, bots, and little tools I want to use myself. Also interested in AI and how to actually build things with it.
+CS student at Nazarbayev University. Mostly writing Python backend stuff, bots, and little tools I want to use myself. Also interested in AI and how to actually build things with it.
 
 Still learning a lot. This GitHub is a mix of personal projects, uni work, and experiments.
 
